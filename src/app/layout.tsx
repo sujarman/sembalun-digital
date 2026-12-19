@@ -13,35 +13,63 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://sembalun-digital.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sembalundigital.com"),
+  metadataBase: new URL(siteUrl),
+
   title: {
-    default: "Sembalun Digital | Jasa Pembuatan Website Lombok",
+    default: "Sembalun Digital | Jasa Pembuatan Website Profesional",
     template: "%s | Sembalun Digital",
   },
+
   description:
-    "Sembalun Digital menyediakan jasa pembuatan website profesional untuk bisnis, villa, hotel, wisata, dan usaha lokal di Sembalun dan Lombok.",
+    "Sembalun Digital menyediakan jasa pembuatan website profesional untuk bisnis, villa, hotel, wisata, travel, dan usaha lokal di Sembalun dan Lombok.",
+
+  applicationName: "Sembalun Digital",
+
   keywords: [
+    "Sembalun Digital",
     "jasa pembuatan website Lombok",
     "jasa website Sembalun",
     "website bisnis Lombok",
     "website villa dan hotel",
     "website travel dan wisata",
-    "Sembalun Digital",
+    "jasa web developer Lombok",
   ],
+
   authors: [{ name: "Sembalun Digital" }],
   creator: "Sembalun Digital",
-  openGraph: {
-    title: "Sembalun Digital | Jasa Pembuatan Website Lombok",
-    description:
-      "Solusi digital bisnis. Bangun identitas bisnis profesional melalui website modern.",
-    siteName: "Sembalun Digital",
-    locale: "id_ID",
-    type: "website",
+  publisher: "Sembalun Digital",
+
+  alternates: {
+    canonical: "/",
   },
+
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: siteUrl,
+    siteName: "Sembalun Digital",
+    title: "Sembalun Digital | Solusi Digital Bisnis",
+    description:
+      "Bangun identitas bisnis profesional melalui website modern bersama Sembalun Digital.",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Sembalun Digital | Jasa Pembuatan Website",
+    description:
+      "Solusi digital bisnis untuk usaha, villa, hotel, dan wisata di Lombok.",
+  },
+
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
   },
 };
 
